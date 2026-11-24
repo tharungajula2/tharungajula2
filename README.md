@@ -2,23 +2,23 @@
 
 *Connecting the dots, one piece at a time.* · [Short tour, no sign-up](https://trelis-world.vercel.app/demo)
 
-It started as Trelis Family, a small app to help my family keep track of my parents' medicines and routines, and grew from there into Mind and Body. The three now sit together in one app, with a small AI helper called Sakha. I use it most days.
+It started as Trelis Family, a small app to help my family keep track of my parents' medicines and routines. It grew into Mind and Body, and Family is now becoming its own app again. Today Trelis World is Mind and Body for one person, and I use it every day.
 
-- **Family:** reminders, health records, and a simpler screen for parents on their own phone.
-- **Mind:** a daily set of puzzles and thinking challenges that adjusts to your level.
-- **Body:** log any kind of movement in your own words; a body map shows what you've worked.
+- **Mind:** a journey of real thinking problems with worked solutions, plus detective stories you solve.
+- **Body:** log any practice in your own words; a body figure and quests show it growing.
+- **Sakha:** a small AI helper that plans your next day. Still being built, not switched on yet.
 
-A few decisions along the way: each part has one job, so the games moved out of Family into Mind and Family stays about care; sign-up asks no health questions, and care features are opt-in; every database table has security rules checked by automated tests, since it holds family health data.
+A few decisions along the way: each app does one job, so Family left to stand on its own; sign-up asks no health questions; every database table has security rules checked by automated tests.
 
-Built with Next.js, TypeScript, Supabase and Vercel. The repo is private; the tour shows the real app on sample data.
+Built with Next.js, TypeScript, Supabase and Vercel. The repo is private; the tour shows the app on sample data.
+
+**Trelis Sr:** gentle games for older adults, in English and Telugu, that work offline. It came from watching which games my parents actually enjoyed. [Live](https://trelis-sr.vercel.app)
 
 ## Other work
 
-- **[Retail Credit Risk](https://github.com/tharungajula2/retail-credit-risk):** a credit-risk study on public lending data (PD scorecard, LGD/EAD, monitoring). Historical results are not yet re-verified.
-- **[Analytics & ML Portfolio](https://github.com/tharungajula2/Analytics-ML-Portfolio):** forecasting compared against simple baselines, plus credit-risk and churn frameworks with tests.
-- **[Curiosity OS](https://github.com/tharungajula2/curiosity-os):** a learning prototype built on a 3D map of concepts for practising better questions.
-- **[better4u](https://github.com/tharungajula2/better4u):** a brand and storefront concept, mainly a design exercise.
+- [Analytics Lab](https://github.com/tharungajula2/analytics-lab): credit risk (PD scorecard, LGD/EAD), forecasting against simple baselines, churn and other studies.
+- [Product Lab](https://github.com/tharungajula2/product-lab): earlier product prototypes and concept studies, each with its own history.
 
 Each project's README says how finished it is.
 
-[LinkedIn](https://www.linkedin.com/in/tharungajula) · tharun.gajula.2@gmail.com
+[LinkedIn](https://www.linkedin.com/in/tharungajula) · [tharun.gajula.2@gmail.com](mailto:tharun.gajula.2@gmail.com)
